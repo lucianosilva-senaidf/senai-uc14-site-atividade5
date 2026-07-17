@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "BWZSxEX0rsM=",
+  "dgSpecHash": "zkUqDGaTqKA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\Exo.WebApi.csproj",
+  "projectFilePath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\Exo.WebApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\lucia\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
     "C:\\Users\\lucia\\.nuget\\packages\\messagepack\\2.1.152\\messagepack.2.1.152.nupkg.sha512",

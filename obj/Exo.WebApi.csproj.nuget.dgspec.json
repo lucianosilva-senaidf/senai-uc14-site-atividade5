@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\Exo.WebApi.csproj": {}
+    "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\Exo.WebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\Exo.WebApi.csproj": {
+    "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\Exo.WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\Exo.WebApi.csproj",
+        "projectUniqueName": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\Exo.WebApi.csproj",
         "projectName": "Exo.WebApi",
-        "projectPath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\Exo.WebApi.csproj",
+        "projectPath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\Exo.WebApi.csproj",
         "packagesPath": "C:\\Users\\lucia\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade3\\obj\\",
+        "outputPath": "C:\\Users\\lucia\\Downloads\\senai-uc14-site-atividade4\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\lucia\\AppData\\Roaming\\NuGet\\NuGet.Config"
